@@ -1,0 +1,5 @@
+{
+  "name": "Radwa Ahmed - AI Math Tutor",
+  "description": "An intelligent web application designed for math teacher Radwa Ahmed. It helps manage students, automatically grades quizzes from text or images using AI, tracks student progress with charts, and provides an AI-powered chat for solving math problems.",
+  "requestFramePermissions": []
+}
